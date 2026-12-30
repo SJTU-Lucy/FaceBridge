@@ -2,9 +2,9 @@
 
 Convert facial expression sequences between **FLAME**, **ARKit52** and **MetaHuman Rig** on the CPU. Pass NumPy arrays in, get per-frame parameters out. All six directions run offline after setup.
 
-[![Animated comparison of FLAME, ARKit52 and MetaHuman Rig. Click to watch all nine examples with sound.](media/preview.webp)](https://cdn.jsdelivr.net/gh/SJTU-Lucy/FaceBridge@main/media/facebridge.mp4)
+https://github.com/user-attachments/assets/cd688ba7-9f9e-4638-8f27-b870b513e7e2
 
-**[Watch the full video with sound](https://cdn.jsdelivr.net/gh/SJTU-Lucy/FaceBridge@main/media/facebridge.mp4)** · 9 examples · 44 seconds · 1080p · [Download MP4](https://raw.githubusercontent.com/SJTU-Lucy/FaceBridge/main/media/facebridge.mp4)
+9 examples · 44 seconds · 1080p · Unmute for audio · [Download the original MP4 (60 fps)](https://raw.githubusercontent.com/SJTU-Lucy/FaceBridge/main/media/facebridge.mp4)
 
 The blue tag marks the input. The other two columns use the converted parameters. FLAME and ARKit use untextured meshes. Unreal Engine renders the Rig curves on Emanuel. The movie starts with FLAME at 0:00, ARKit52 at 0:15 and Rig at 0:27. The audio is for comparison only.
 
